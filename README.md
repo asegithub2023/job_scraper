@@ -25,6 +25,14 @@ The goal of this project is to demonstrate real-world Python skills such as **we
 * Timestamped output files for easy tracking
 * Clean, modular, and readable code
 
+## 📷 Screenshots
+
+**Terminal Output:**  
+![Terminal Output](screenshots/terminal.jpg)
+
+**Excel Report Preview:**  
+![Excel Report](screenshots/excel.jpg)
+
 ---
 
 ## 🛠 Technologies Used
